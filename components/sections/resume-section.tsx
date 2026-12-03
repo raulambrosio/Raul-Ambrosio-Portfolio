@@ -58,7 +58,7 @@ export function ResumeSection() {
           variants={rise}
           href="data/CV_Geraldo_Ambrosio.pdf"
           download
-          className="group inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 font-medium text-primary-foreground transition-all hover:-translate-y-0.5 hover:glow-pink"
+          className="group inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 font-medium text-primary-foreground transition-all hover:-translate-y-0.5 hover:glow-primary"
         >
           <DownloadIcon className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
           Download CV
@@ -67,7 +67,7 @@ export function ResumeSection() {
 
       {/* Photo + badges */}
       <motion.div variants={rise} className="relative mx-auto w-full max-w-sm">
-        <div className="overflow-hidden rounded-[2rem] border border-primary/40 bg-card p-2 glow-pink">
+        <div className="overflow-hidden rounded-[2rem] border border-primary/40 bg-card p-2 glow-primary">
           <Image
             src="/imagens/mirrorphot.png"
             alt="Raúl Ambrósio"

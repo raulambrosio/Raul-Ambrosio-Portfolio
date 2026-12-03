@@ -1,6 +1,6 @@
 import type { SVGProps } from 'react'
 
-/* Brand + utility icons. All use currentColor so they inherit the pink accent. */
+/* Brand + utility icons. All use currentColor so they inherit the accent. */
 
 export function GithubIcon(props: SVGProps<SVGSVGElement>) {
   return (

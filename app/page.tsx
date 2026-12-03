@@ -36,7 +36,7 @@ export default function Page() {
           className="pointer-events-none fixed inset-0 -z-10"
           style={{
             background:
-              'radial-gradient(60% 50% at 50% 0%, oklch(0.68 0.22 355 / 0.12), transparent 70%)',
+              'radial-gradient(60% 50% at 50% 0%, color-mix(in oklch, var(--primary) 12%, transparent), transparent 70%)',
           }}
         />
 

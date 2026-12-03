@@ -43,26 +43,25 @@
 
 :root {
   color-scheme: dark;
-  /* Raúl Ambrósio identity: dark base + pink accent */
-  --background: oklch(0.16 0.006 300);
-  --foreground: oklch(0.97 0.005 320);
-  --card: oklch(0.21 0.01 310);
-  --card-foreground: oklch(0.97 0.005 320);
-  --popover: oklch(0.21 0.01 310);
-  --popover-foreground: oklch(0.97 0.005 320);
-  /* pink #fe439e */
-  --primary: oklch(0.68 0.22 355);
-  --primary-foreground: oklch(0.15 0.01 320);
-  --secondary: oklch(0.26 0.012 310);
-  --secondary-foreground: oklch(0.97 0.005 320);
-  --muted: oklch(0.26 0.012 310);
-  --muted-foreground: oklch(0.72 0.02 320);
-  --accent: oklch(0.68 0.22 355);
-  --accent-foreground: oklch(0.15 0.01 320);
+  /* Raúl Ambrósio identity: dark base + lime accent */
+  --background: oklch(0.11 0.005 130);
+  --foreground: oklch(0.97 0.005 130);
+  --card: oklch(0.16 0.008 130);
+  --card-foreground: oklch(0.97 0.005 130);
+  --popover: oklch(0.16 0.008 130);
+  --popover-foreground: oklch(0.97 0.005 130);
+  --primary: oklch(0.89 0.24 128);
+  --primary-foreground: oklch(0.12 0.01 130);
+  --secondary: oklch(0.22 0.008 130);
+  --secondary-foreground: oklch(0.97 0.005 130);
+  --muted: oklch(0.22 0.008 130);
+  --muted-foreground: oklch(0.72 0.01 130);
+  --accent: oklch(0.89 0.24 128);
+  --accent-foreground: oklch(0.12 0.01 130);
   --destructive: oklch(0.62 0.24 27);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.68 0.22 355);
+  --ring: oklch(0.89 0.24 128);
   --radius: 0.75rem;
 }
 
@@ -81,8 +80,8 @@
     -webkit-text-stroke: 1.5px var(--primary);
     text-stroke: 1.5px var(--primary);
   }
-  .glow-pink {
-    box-shadow: 0 0 40px -8px oklch(0.68 0.22 355 / 0.55);
+  .glow-primary {
+    box-shadow: 0 0 40px -8px color-mix(in oklch, var(--primary) 55%, transparent);
   }
 }
 

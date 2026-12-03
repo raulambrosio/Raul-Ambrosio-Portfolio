@@ -25,7 +25,7 @@ export function AboutSection() {
       {/* Photo side */}
       <motion.div variants={rise} className="flex justify-center md:justify-start">
         <div className="relative">
-          <div className="glow-pink overflow-hidden rounded-[2rem] border border-primary/40 bg-card p-2">
+          <div className="glow-primary overflow-hidden rounded-[2rem] border border-primary/40 bg-card p-2">
             <Image
               src="/imagens/rayl2.png"
               alt="Portrait of Raúl Ambrósio"
