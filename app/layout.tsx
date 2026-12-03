@@ -13,7 +13,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: 'Raúl Ambrósio | Dev & Designer Portfolio',
   description:
-    'Portfolio of Raúl Ambrósio — a self-taught Graphic Designer and Software Developer based in Luanda, Angola. Pragmatic, beautiful and responsive projects.',
+    'Portfolio of  Geraldo Raúl Ambrósio — a self-taught Graphic Designer and Software Developer based in Luanda, Angola. Pragmatic, beautiful and responsive projects.',
   generator: 'v0.app',
   keywords: [
     'Raúl Ambrósio',
@@ -23,7 +23,11 @@ export const metadata: Metadata = {
     'Angola',
     'Luanda',
     'Web Developer',
+    'Geraldo Ambrósio',
   ],
+  verification: {
+    google:'gFNzbQltoR8NpqzFC_astvN7Nrpwf3lF1rXOb7D_-Do',
+  },
   authors: [{ name: 'Raúl Ambrósio' }],
   openGraph: {
     title: 'Raúl Ambrósio | Dev & Designer Portfolio',
